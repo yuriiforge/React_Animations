@@ -23,7 +23,7 @@ Framer Motion is a production-ready animation library for React that makes it ea
 1. Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/yuriiforge/React_Animations.git
 cd your-repo
 npm install
 ```
